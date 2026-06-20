@@ -27,7 +27,7 @@ production dashboards serving thousands of active users.
 
 ## Run it locally
 
-\`\`\`bash
+ ```
 npm install
 ng serve
-\`\`\`
+ ```
