@@ -1,27 +1,33 @@
-# FeatureFlagAngular
+# Feature Flags in Angular
 
-This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 12.2.3.
+A practical example of implementing feature flags in an Angular application —
+allowing features to be toggled on/off without a new deployment.
 
-## Development server
+## Why this matters
 
-Run `ng serve` for a dev server. Navigate to `http://localhost:4200/`. The app will automatically reload if you change any of the source files.
+In production apps, shipping incomplete features behind a flag lets teams
+merge code safely, run A/B tests, and do gradual rollouts without blocking
+the release pipeline.
 
-## Code scaffolding
+## What's inside
 
-Run `ng generate component component-name` to generate a new component. You can also use `ng generate directive|pipe|service|class|guard|interface|enum|module`.
+- A lightweight feature flag service using Angular's dependency injection
+- Example of conditionally rendering UI based on flag state
+- Pattern for combining flags with route guards
 
-## Build
+## Tech used
 
-Run `ng build` to build the project. The build artifacts will be stored in the `dist/` directory.
+Angular, TypeScript, RxJS
 
-## Running unit tests
+## Key takeaway
 
-Run `ng test` to execute the unit tests via [Karma](https://karma-runner.github.io).
+This pattern scales well for teams that need to ship work-in-progress
+features safely alongside stable code — something I've applied in
+production dashboards serving thousands of active users.
 
-## Running end-to-end tests
+## Run it locally
 
-Run `ng e2e` to execute the end-to-end tests via a platform of your choice. To use this command, you need to first add a package that implements end-to-end testing capabilities.
-
-## Further help
-
-To get more help on the Angular CLI use `ng help` or go check out the [Angular CLI Overview and Command Reference](https://angular.io/cli) page.
+\`\`\`bash
+npm install
+ng serve
+\`\`\`
